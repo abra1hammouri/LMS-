@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap');
+
+body{
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    width: 100%;
+}
+
+.form-title {
+    color: #1A2D62 !important;
+    font-size: 50px !important;
+
+    font-weight: 800 !important;
+    margin-bottom: 2rem !important;
+}
+
+.form-label {
+    color: #1A2D62 !important;
+
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    margin-bottom: 12px !important;
+    display: block !important;
+}
+.btn{
+    background-color: #2ECA7F !important;
+    color: #fff !important;
+    border-radius: 100px !important;
+    font-weight: 600 !important;
+
+}
+
+.form-control {
+    background-color: #f4f4f4 !important;
+    border-radius: 4px !important;
+    padding: 18px 20px !important;
+}
+.contact-section{
+    background: #FDFDFD;
+    padding: 60px 0;
+}
+

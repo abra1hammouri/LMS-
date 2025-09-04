@@ -1,0 +1,102 @@
+
+.pagination-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    background: rgba(0, 0, 0, 0);
+    border: 1px solid #cdcfd5;
+    border-radius: 6px;
+    padding: 7px 18px;
+    margin: 40px 0 0;
+    box-shadow: none;
+}
+
+.pagination-info {
+    display: flex;
+    align-items: center;
+    
+}
+
+.page-text {
+    color: #212327;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.page-numbers {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.page-number {
+    color: #1A2D62;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.page-number.active {
+    color: #2ECA7F;
+    position: relative;
+}
+
+.page-number.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 2px;
+    background-color: #2ECA7F;
+    border-radius: 1px;
+}
+
+
+
+.pagination-button {
+    background-color: #f8f9fa;
+    border: none;
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pagination-button:hover {
+    background-color: #2ECA7F;
+    color: white;
+}
+
+.pagination-button i {
+    color: #2ECA7F;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.pagination-button:hover i {
+    color: white;
+}
+
+.pagination-button:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+

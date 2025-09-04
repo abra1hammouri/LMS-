@@ -1,0 +1,12 @@
+body {
+    padding-top: 80px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+main, section {
+    position: relative;
+    z-index: 1;
+}

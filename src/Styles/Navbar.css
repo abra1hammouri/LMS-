@@ -1,0 +1,18 @@
+
+.navbar-nav .nav-link {
+    color: #1a2d62;
+    font-weight: 600;
+    text-transform: capitalize;
+    -webkit-transition: .5s;
+    -o-transition: .5s;
+    transition: .5s;
+    font-size: 16px;
+    padding: 24px 0 26px;
+    display: block;
+}
+.navbar-nav .nav-link:hover {
+  color: #2eca7f;
+}
+.link-con {
+  text-decoration: none;
+}

@@ -1,0 +1,211 @@
+.footer {
+    background-color: #1A2D62;
+    color: #ffffff;
+    position: relative;
+    z-index: 1000;
+    padding-bottom: 20px;
+}
+
+.footer-content {
+    padding: 60px 0 10px 0;
+}
+
+.footer-brand .brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   margin: 0 0 20px;
+}
+
+.logo-img { 
+    height: auto;
+    object-fit: contain;
+    max-width: 100%;
+}
+
+.footer-brand .brand-description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+.social-section{
+    margin-top: 15px;
+}
+.social-title{
+    color: #ffffff;
+    font-size: 16px;
+    display: inline-block;
+    margin-right: 10px;
+}
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+.social-icons i:hover{
+ color: #2ECA7F;
+   cursor: pointer;
+  transition: 2s;
+}
+.social-icons i {
+    font-size: 18px;
+}
+
+.footer-heading {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+}
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li:hover{
+    margin-bottom: 12px;
+    color: #2ECA7F;
+    cursor: pointer;
+   transition: 2s;
+ 
+}
+
+.footer-links li {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items:center;
+   gap: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-icon {
+    font-size: 30px;
+    color: #2ECA7F;
+    margin-top: 2px;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.contact-label {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+.contact-value {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+
+.footer-bottom {
+   
+   border-top: 1px solid #243c80;
+   margin-top: 40px;
+   padding-top: 30px;
+   padding-bottom: 15px;
+}
+
+.legal-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.legal-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.legal-links a:hover {
+    color: #2ECA7F;
+    text-decoration: underline;
+}
+.copyright{
+    color: #ffffff;
+    font-size: 16px;
+}
+
+
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 40px 0;
+  }
+  
+  .footer-title {
+    font-size: 18px;
+  }
+  
+  .footer-text {
+    font-size: 14px;
+  }
+  
+  .contact-icon {
+    font-size: 24px;
+  }
+  
+  .contact-label {
+    font-size: 14px;
+  }
+  
+  .contact-value {
+    font-size: 14px;
+  }
+  
+  .footer-bottom {
+    padding: 20px 0;
+  }
+  
+  .footer-bottom-text {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-section {
+    padding: 35px 0;
+  }
+  
+  .footer-title {
+    font-size: 16px;
+  }
+  
+  .footer-text {
+    font-size: 13px;
+  }
+  
+  .contact-icon {
+    font-size: 22px;
+  }
+  
+  .contact-label {
+    font-size: 13px;
+  }
+  
+  .contact-value {
+    font-size: 13px;
+  }
+  
+  .footer-bottom {
+    padding: 18px 0;
+  }
+  
+  .footer-bottom-text {
+    font-size: 13px;
+  }
+}
